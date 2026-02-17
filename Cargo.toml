@@ -1,0 +1,16 @@
+[package]
+name = "url-cleaner"
+version = "1.0.0"
+edition = "2021"
+description = "Strip tracking parameters from URLs"
+authors = ["Developer"]
+
+[dependencies]
+url = "2.5"
+clap = { version = "4.4", features = ["derive"] }
+urlencoding = "2.1"
+
+[profile.release]
+strip = true
+lto = true
+codegen-units = 1
